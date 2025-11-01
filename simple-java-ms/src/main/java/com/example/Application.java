@@ -11,7 +11,7 @@ public class Application {
 
     @GetMapping("/")
     public String hello() {
-        return "Hello from simple-java-ms!";
+        return "Hello from simple-java-ms! - Krishnakumar Chinnusamy";
     }
 
     public static void main(String[] args) {
